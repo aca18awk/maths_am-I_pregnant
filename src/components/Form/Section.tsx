@@ -19,11 +19,11 @@ export default function Section({ header, description, link }: SectionProps) {
       <SectionDescription>
         <FormattedMessage id={description} />
       </SectionDescription>
-      {/* {link && (
+      {link && (
         <SectionDescription>
           <FormattedMessage id={link.placeholder} />
         </SectionDescription>
-      )} */}
+      )}
     </>
   );
 }

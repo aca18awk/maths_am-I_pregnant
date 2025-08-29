@@ -41,6 +41,7 @@ export default function MultiAnswerQuestion({
             value={name}
             onChange={(e) => updateList(e.target.value, e.target.checked)}
             disabled={disabled}
+            required={required}
           />
           <span className="checkmark"></span>
           <FormattedMessage id={name} />
